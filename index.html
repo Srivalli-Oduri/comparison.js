@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparison Operators</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f5ef;
+            margin: 0;
+            padding: 50px 20px;
+        }
+
+        .container {
+            width: 400px;
+            max-width: 100%;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #244b38;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 11px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            margin-bottom: 18px;
+            border-color: #47795a;
+        }
+
+        button {
+            width: 100%;
+            padding: 11px;
+            background-color: #315c43;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+            margin-bottom: 10px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #1f402e;
+        }
+
+        #result {
+            margin-top: 15px;
+            padding: 12px;
+            color: #244b38;
+            background-color: #edf4ee;
+            border-radius: 6px;
+            font-weight: bold;
+            text-align: left;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Comparison Operators</h2>
+
+        <label for="num1">Enter first number:</label>
+        <input type="number" id="num1" placeholder="Enter first number">
+
+        <label for="num2">Enter second number:</label>
+        <input type="number" id="num2" placeholder="Enter second number">
+
+        <button onclick="equal()">Equal (==)</button>
+        <button onclick="strictEqual()">Strict Equal (===)</button>
+        <button onclick="notEqual()">Not Equal (!=)</button>
+        <button onclick="strictNotEqual()">Strict Not Equal (!==)</button>
+        <button onclick="greater()">Greater Than (>)</button>
+        <button onclick="less()">Less Than (<)</button>
+        <button onclick="greaterEqual()">Greater Than or Equal (>=)</button>
+        <button onclick="lessEqual()">Less Than or Equal (<=)</button>
+
+        <p id="result"></p>
+
+    </div>
+
+    <script>
+
+        function equal() {
+            const num1 = Number(document.getElementById("num1").value);
+            const num2 = Number(document.getElementById("num2").value);
+
+            const result = num1 == num2;
+
+            document.getElementById("result").innerText = "Result: " + result;
+        }
+
+        function strictEqual() {
+            const num1 = Number(document.getElementById("num1").value);
+            const num2 = Number(document.getElementById("num2").value);
+
+            const result = num1 === num2;
+
+            document.getElementById("result").innerText = "Result: " + result;
+        }
+
+        function notEqual() {
+            const num1 = Number(document.getElementById("num1").value);
+            const num2 = Number(document.getElementById("num2").value);
+
+            const result = num1 != num2;
+
+            document.getElementById("result").innerText = "Result: " + result;
+        }
+
+        function strictNotEqual() {
+            const num1 = Number(document.getElementById("num1").value);
+            const num2 = Number(document.getElementById("num2").value);
+
+            const result = num1 !== num2;
+
+            document.getElementById("result").innerText = "Result: " + result;
+        }
+
+        function greater() {
+            const num1 = Number(document.getElementById("num1").value);
+            const num2 = Number(document.getElementById("num2").value);
+
+            const result = num1 > num2;
+
+            document.getElementById("result").innerText = "Result: " + result;
+        }
+
+        function less() {
+            const num1 = Number(document.getElementById("num1").value);
+            const num2 = Number(document.getElementById("num2").value);
+
+            const result = num1 < num2;
+
+            document.getElementById("result").innerText = "Result: " + result;
+        }
+
+        function greaterEqual() {
+            const num1 = Number(document.getElementById("num1").value);
+            const num2 = Number(document.getElementById("num2").value);
+
+            const result = num1 >= num2;
+
+            document.getElementById("result").innerText = "Result: " + result;
+        }
+
+        function lessEqual() {
+            const num1 = Number(document.getElementById("num1").value);
+            const num2 = Number(document.getElementById("num2").value);
+
+            const result = num1 <= num2;
+
+            document.getElementById("result").innerText = "Result: " + result;
+        }
+
+    </script>
+
+</body>
+</html>
